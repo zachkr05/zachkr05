@@ -4,7 +4,7 @@
 
 I'm an MS student in Computer Science at the University of Virginia and a researcher in the LIVE Lab, advised by Prof. Yen-Ling Kuo. I want robots to understand the people they work with: what they want, what they believe, and when that changes.
 
-**Research interests:** theory of mind · world models · vision-language-action models
+**Research interests:** theory of mind · online learning · robotics
 
 Right now I'm asking how a robot can tell when its model of a collaborator has stopped explaining what that person does, learn a better one through interaction, and keep planning with it ([ContinualToM](https://zachkr05.github.io/research/)).
 
